@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer Circle Background -->
+    <path
+        android:pathData="M 100,10 A 90,90 0 1,1 99.99,10 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#111111"
+        android:strokeWidth="5" />
+
+    <!-- Inner Circle Ring (LPU Orange) -->
+    <path
+        android:pathData="M 100,32 A 68,68 0 1,1 99.99,32 Z"
+        android:fillColor="#EF7D00"
+        android:strokeColor="#111111"
+        android:strokeWidth="4" />
+
+    <!-- Stylized Black Rays across Orange Circle -->
+    <path
+        android:pathData="M 68,36 L 80,33 L 42,92 L 32,84 Z"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M 92,32 L 105,32 L 72,100 L 60,98 Z"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M 120,38 L 132,44 L 102,100 L 90,96 Z"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M 148,56 L 158,66 L 122,100 L 112,94 Z"
+        android:fillColor="#000000" />
+
+    <!-- Outer Ring Text Accent Lines -->
+    <path
+        android:pathData="M 100,16 A 84,84 0 0,1 184,100"
+        android:strokeColor="#111111"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M 100,184 A 84,84 0 0,1 16,100"
+        android:strokeColor="#111111"
+        android:strokeWidth="1.5" />
+
+</vector>
